@@ -40,7 +40,7 @@ CipherLab/
 ├── index.html
 └── README.md
 ```
-
+ Live URL: https://otpcipher.netlify.app
 ## ⚙️ How to Run the Project
 
 1. Clone the repository:
