@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CipherLab | One-Time Pad</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>CipherLab</h1>
+        <p>One-Time Pad Encryption System</p>
+    </header>
+
+
+    <nav class="main-nav">
+        <div class="nav-brand">CipherLab<span>.</span></div>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#encryption">Encrypt</a>
+            <a href="#decryption">Decrypt</a>
+            <a href="#algorithm">Algorithm</a>
+            <a href="#security">Security</a>
+            <a href="#about">About</a>
+            <a href="#more">More</a>
+        </div>
+    </nav>
+
+
+    <main>
+
+        <section id="home">
+
+            <section id="home" class="hero">
+
+                <div class="hero-content">
+
+                    <span class="hero-label">
+                        CRYPTOGRAPHY PROJECT
+                    </span>
+
+                    <h2>
+                        Explore the Science of
+                        <span>Secret Communication</span>
+                    </h2>
+
+                    <p>
+                        Discover how the One-Time Pad algorithm
+                        transforms readable messages into encrypted
+                        information using a random secret key.
+                        Learn encryption, decryption and the
+                        principles of perfect secrecy.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#encryption" class="hero-btn primary">
+                            Try Encryption
+                        </a>
+
+                        <a href="#algorithm" class="hero-btn secondary">
+                            Explore Algorithm
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="hero-footer">
+                    <div>
+                        <strong>01</strong>
+                        <span>Encryption</span>
+                    </div>
+
+                    <div>
+                        <strong>02</strong>
+                        <span>Decryption</span>
+                    </div>
+
+                    <div>
+                        <strong>03</strong>
+                        <span>Security Analysis</span>
+                    </div>
+                </div>
+
+            </section>
+
+        </section>
+
+
+        <section id="encryption">
+            <h2>One-Time Pad Encryption</h2>
+
+            <label for="plainText">Enter Plaintext</label>
+            <textarea id="plainText" placeholder="Enter your message..."></textarea>
+
+            <label for="encryptionKey">Secret Key</label>
+            <textarea id="encryptionKey" placeholder="Your random key..."></textarea>
+
+            <button id="generateKeyBtn">Generate Random Key</button>
+            <button id="encryptBtn">Encrypt Message</button>
+
+            <h3>Encrypted Message</h3>
+            <div id="encryptedOutput"></div>
+        </section>
+
+
+
+        <section id="decryption">
+            <h2>One-Time Pad Decryption</h2>
+
+            <label for="cipherText">Enter Ciphertext</label>
+            <textarea id="cipherText" placeholder="Enter encrypted message..."></textarea>
+
+            <label for="decryptionKey">Secret Key</label>
+            <textarea id="decryptionKey" placeholder="Enter the original secret key..."></textarea>
+
+            <button id="decryptBtn">Decrypt Message</button>
+
+            <h3>Original Message</h3>
+            <div id="decryptedOutput"></div>
+        </section>
+
+
+        <section id="algorithm">
+            <h2>OTP Algorithm Demonstration</h2>
+
+            <p>
+                Enter a message and its secret key to
+                understand how OTP encryption works.
+            </p>
+
+            <label for="demoPlainText">Plaintext</label>
+            <input type="text" id="demoPlainText" placeholder="Example: HELLO">
+
+            <label for="demoKey">Secret Key</label>
+            <input type="text" id="demoKey" placeholder="Example: XMCKL">
+
+            <button id="demoBtn">
+                Show Encryption Steps
+            </button>
+
+            <div id="demoOutput"></div>
+        </section>
+
+        <section id="security">
+
+            <h2>Security Analysis</h2>
+
+            <h3>1. Attacks on One-Time Pad</h3>
+
+            <h4>Key Reuse Attack</h4>
+            <p>
+                Reusing the same secret key for multiple
+                messages can expose information about them.
+            </p>
+
+            <h4>Brute Force Attack</h4>
+            <p>
+                An attacker may attempt different possible keys.
+                However, a correctly implemented One-Time Pad
+                provides perfect secrecy, meaning brute-force
+                attempts alone cannot identify the original
+                plaintext without additional information.
+            </p>
+
+            <h4>Known Plaintext Attack</h4>
+            <p>
+                An attacker uses known plaintext and its
+                corresponding ciphertext to discover
+                the matching key characters.
+            </p>
+
+            <h4>Weak Key Generation</h4>
+            <p>
+                Predictable or non-random keys can weaken
+                the security of encryption.
+            </p>
+
+            <h3>2. Limitations</h3>
+
+            <ul>
+                <li>Key must be as long as the message.</li>
+                <li>Key distribution is difficult.</li>
+                <li>Key storage requires protection.</li>
+                <li>Key reuse compromises security.</li>
+            </ul>
+
+            <h3>3. Countermeasures</h3>
+
+            <ul>
+                <li>Generate truly random keys.</li>
+                <li>Never reuse an encryption key.</li>
+                <li>Keep secret keys confidential.</li>
+                <li>Protect key distribution and storage.</li>
+            </ul>
+
+            <h3>4. Security Properties</h3>
+
+            <p>
+                A correctly implemented One-Time Pad
+                provides perfect secrecy when all its
+                security requirements are satisfied.
+            </p>
+
+        </section>
+
+        <section id="more">
+            <h2>Explore More</h2>
+
+            <div class="more-container">
+
+                <div class="more-card">
+                    <h3>OTP History</h3>
+                    <p>Discover the development of
+                        One-Time Pad cryptography.</p>
+                    <a href="#history">Explore History</a>
+                </div>
+
+                <div class="more-card">
+                    <h3>Real-Life Applications</h3>
+                    <p>Learn where One-Time Pad
+                        encryption has been used.</p>
+                    <a href="#applications">Explore Applications</a>
+                </div>
+
+                <div class="more-card">
+                    <h3>Limitations</h3>
+                    <p>Understand the challenges
+                        of using OTP.</p>
+                    <a href="#limitations">Explore Limitations</a>
+                </div>
+
+                <div class="more-card">
+                    <h3>References</h3>
+                    <p>Explore the academic sources
+                        behind this project.</p>
+                    <a href="#references">View References</a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- OTP HISTORY -->
+        <section id="history">
+            <h2>History of One-Time Pad</h2>
+
+            <h3>1917 – Gilbert Vernam</h3>
+            <p>
+                Gilbert S. Vernam developed an encryption
+                system for telegraph communication.
+            </p>
+
+            <h3>1919 – Vernam Patent</h3>
+            <p>
+                Vernam's encryption system was patented,
+                becoming an important development in
+                mechanized cryptography.
+            </p>
+
+            <h3>1949 – Claude Shannon</h3>
+            <p>
+                Claude Shannon mathematically established
+                the concept of perfect secrecy in his
+                research on communication security.
+            </p>
+
+            <h3>Modern Era</h3>
+            <p>
+                Today, OTP is mainly studied in cryptography
+                because of its theoretical importance and
+                perfect-secrecy property.
+            </p>
+        </section>
+
+
+        <!-- REAL-LIFE APPLICATIONS -->
+        <section id="applications">
+            <h2>Real-Life Applications</h2>
+
+            <h3>1. Diplomatic Communication</h3>
+            <p>
+                Historically used to protect confidential
+                communications between governments.
+            </p>
+
+            <h3>2. Military Communication</h3>
+            <p>
+                Used in specialized military communication
+                to protect sensitive information.
+            </p>
+
+            <h3>3. Intelligence Operations</h3>
+            <p>
+                Historically used by intelligence agencies
+                to protect secret messages.
+            </p>
+
+            <h3>4. Cryptography Education</h3>
+            <p>
+                Used to demonstrate encryption, decryption
+                and perfect secrecy.
+            </p>
+        </section>
+
+
+        <!-- LIMITATIONS -->
+        <section id="limitations">
+            <h2>Limitations of One-Time Pad</h2>
+
+            <h3>1. Key Length</h3>
+            <p>
+                The key must be at least as long as
+                the message being encrypted.
+            </p>
+
+            <h3>2. Key Distribution</h3>
+            <p>
+                Both communicating parties must securely
+                obtain the same secret key.
+            </p>
+
+            <h3>3. Key Reuse</h3>
+            <p>
+                Reusing a key compromises the security
+                of the encryption system.
+            </p>
+
+            <h3>4. Key Storage</h3>
+            <p>
+                Secret keys must be stored securely
+                and protected from unauthorized access.
+            </p>
+
+            <h3>5. No Built-in Authentication</h3>
+            <p>
+                Basic OTP does not verify the sender's
+                identity or detect message modification.
+            </p>
+
+            <h3>6. Practical Difficulty</h3>
+            <p>
+                Generating, distributing and managing
+                large random keys is difficult.
+            </p>
+        </section>
+
+
+        <!-- REFERENCES -->
+        <section id="references">
+            <h2>References</h2>
+
+            <ol>
+                <li>
+                    Claude E. Shannon (1949).
+                    <i>Communication Theory of Secrecy Systems.</i>
+                    Bell System Technical Journal.
+                    <br>
+                    <a href="https://netlab.cs.ucla.edu/wiki/files/shannon1949.pdf" target="_blank"
+                        rel="noopener noreferrer">
+                        Read Research Paper
+                    </a>
+                </li>
+
+                <li>
+                    Gilbert S. Vernam (1926).
+                    <i>Cipher Printing Telegraph Systems.</i>
+                    <br>
+                    <a href="https://patents.google.com/patent/US1310719A/en" target="_blank" rel="noopener noreferrer">
+                        Read Patent
+                    </a>
+                </li>
+
+                <li>
+                    Encyclopaedia Britannica.
+                    <i>Cryptology.</i>
+                    <br>
+                    <a href="https://www.britannica.com/topic/cryptology" target="_blank" rel="noopener noreferrer">
+                        Read Article
+                    </a>
+                </li>
+            </ol>
+        </section>
+
+        <section id="about">
+            <h2>About One-Time Pad</h2>
+            <p>
+                One-Time Pad is a symmetric encryption
+                technique that uses a random secret key.
+            </p>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <h2>CipherLab<span>.</span></h2>
+                <p>
+                    Exploring the principles of
+                    One-Time Pad cryptography.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Explore</h3>
+                <a href="#home">Home</a>
+                <a href="#encryption">Encryption</a>
+                <a href="#decryption">Decryption</a>
+                <a href="#algorithm">Algorithm</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Learn More</h3>
+                <a href="#security">Security Analysis</a>
+                <a href="#history">OTP History</a>
+                <a href="#applications">Applications</a>
+                <a href="#references">References</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                © 2026 CipherLab. Educational Cryptography Project.
+            </p>
+            <p>
+                Built for learning and understanding OTP.
+            </p>
+        </div>
+
+    </footer>
+
+    <script src="js/encrypt.js"></script>
+    <script src="js/decrypt.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
